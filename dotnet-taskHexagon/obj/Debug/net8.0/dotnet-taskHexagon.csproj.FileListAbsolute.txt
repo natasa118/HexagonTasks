@@ -1,0 +1,14 @@
+C:\Users\Korisnik\Desktop\dotnet-taskHexagon\bin\Debug\net8.0\dotnet-taskHexagon.exe
+C:\Users\Korisnik\Desktop\dotnet-taskHexagon\bin\Debug\net8.0\dotnet-taskHexagon.deps.json
+C:\Users\Korisnik\Desktop\dotnet-taskHexagon\bin\Debug\net8.0\dotnet-taskHexagon.runtimeconfig.json
+C:\Users\Korisnik\Desktop\dotnet-taskHexagon\bin\Debug\net8.0\dotnet-taskHexagon.dll
+C:\Users\Korisnik\Desktop\dotnet-taskHexagon\bin\Debug\net8.0\dotnet-taskHexagon.pdb
+C:\Users\Korisnik\Desktop\dotnet-taskHexagon\obj\Debug\net8.0\dotnet-taskHexagon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Korisnik\Desktop\dotnet-taskHexagon\obj\Debug\net8.0\dotnet-taskHexagon.AssemblyInfoInputs.cache
+C:\Users\Korisnik\Desktop\dotnet-taskHexagon\obj\Debug\net8.0\dotnet-taskHexagon.AssemblyInfo.cs
+C:\Users\Korisnik\Desktop\dotnet-taskHexagon\obj\Debug\net8.0\dotnet-taskHexagon.csproj.CoreCompileInputs.cache
+C:\Users\Korisnik\Desktop\dotnet-taskHexagon\obj\Debug\net8.0\dotnet-taskHexagon.dll
+C:\Users\Korisnik\Desktop\dotnet-taskHexagon\obj\Debug\net8.0\refint\dotnet-taskHexagon.dll
+C:\Users\Korisnik\Desktop\dotnet-taskHexagon\obj\Debug\net8.0\dotnet-taskHexagon.pdb
+C:\Users\Korisnik\Desktop\dotnet-taskHexagon\obj\Debug\net8.0\dotnet-taskHexagon.genruntimeconfig.cache
+C:\Users\Korisnik\Desktop\dotnet-taskHexagon\obj\Debug\net8.0\ref\dotnet-taskHexagon.dll
